@@ -1,0 +1,13 @@
+# requirements.txt
+torch
+torchvision # 添加这一行
+transformers
+accelerate
+sentencepiece
+protobuf
+faiss-cpu
+huggingface_hub
+langchain
+langchain-community
+streamlit
+pypdf
